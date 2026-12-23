@@ -1,12 +1,12 @@
 [![Mithryl Labs](assets/cover.png)](https://www.mithryl.dev/)
 
-Mithryl Labs builds custom software for businesses and open source tools for developers. The studio connects existing systems, automates repetitive work and builds native apps when a task belongs on the desktop.
+Mithryl Labs builds custom software for businesses and open-source tools for developers. The studio connects systems that don’t talk to each other and automates routine work, from data entry to reporting.
 
 ## Open source
 
 | [Keyloom](https://github.com/mithryl/keyloom-macos) | [Mimir](https://github.com/mithryl/mimir) |
 | :--- | :--- |
-| [![Keyloom lighting editor with a simulated Drop CSTM65](assets/keyloom.png)](assets/keyloom.png) | [![Mimir sample audit identifying a missing lockfile](assets/mimir.png)](assets/mimir.png) |
+| <a href="assets/keyloom.png"><img src="assets/keyloom.png" width="500" alt="Keyloom lighting editor with a simulated Drop CSTM65"></a> | <a href="assets/mimir.png"><img src="assets/mimir.png" width="500" alt="Mimir sample audit identifying a missing lockfile"></a> |
 | Remap keys, assign Fn shortcuts and adjust lighting on compatible Drop keyboards from macOS. Keyloom saves a local backup before applying changes. | Review a Claude Code setup or a project for security, performance and usability issues. Mimir explains what it found and suggests a fix for each finding. |
 | **Swift · SwiftUI · USB HID** | **Python · Git · Claude Code** |
 | [Check keyboard compatibility](https://github.com/mithryl/keyloom-macos#keyboard-compatibility) | [Run a first audit](https://github.com/mithryl/mimir#quick-start) |
