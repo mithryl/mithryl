@@ -1,36 +1,34 @@
 [![Mithryl Labs](assets/cover.png)](https://www.mithryl.dev/)
 
-Mithryl Labs builds custom software for businesses and open-source tools for developers. The studio connects systems that don’t talk to each other and automates routine work, from data entry to reporting.
+Mithryl Labs builds custom software that connects the tools businesses already use. We automate work like transferring client details from intake forms to scheduling systems and compiling reports from multiple sources.
+
+## Business applications
+
+| [Proposal Kit](https://github.com/mithryl/proposal-kit) | [Meridian](https://github.com/mithryl/meridian-prep) |
+| :--- | :--- |
+| <a href="assets/proposal-kit.png"><img src="assets/proposal-kit.png" width="500" alt="Proposal for a dispatch board serving two field crews"></a> | <a href="assets/meridian-prep.png"><img src="assets/meridian-prep.png" width="500" alt="Product manager interview brief for a bicycle repair business"></a> |
+| Pair a proposal with a kickoff form that adapts to each client. A team that uses a shared calendar gets different questions from one that uses a whiteboard. | Prepare for an interview with a brief tailored to the role. Review company news, rehearse likely questions and plan what to ask the interviewer. |
+| **Next.js · React · TypeScript** | **Next.js · TypeScript · Anthropic API** |
+| [Walk through a proposal](https://github.com/mithryl/proposal-kit#walk-through-the-demo) | [Explore a sample brief](https://github.com/mithryl/meridian-prep#sample-mode) |
 
 ## Hardware and developer tools
 
 | [Keyloom](https://github.com/mithryl/keyloom-macos) | [Mimir](https://github.com/mithryl/mimir) |
 | :--- | :--- |
 | <a href="assets/keyloom.png"><img src="assets/keyloom.png" width="500" alt="Keyloom lighting editor with a simulated Drop CSTM65"></a> | <a href="assets/mimir.png"><img src="assets/mimir.png" width="500" alt="Mimir sample audit identifying a missing lockfile"></a> |
-| Remap keys, assign Fn shortcuts and adjust lighting on compatible Drop keyboards from macOS. Keyloom saves a local backup before applying changes. | Review a Claude Code setup or a project for security, performance and usability issues. Mimir explains what it found and suggests a fix for each finding. |
+| Remap keys and adjust RGB lighting on compatible Drop keyboards from macOS. Give any supported key a second action with Fn. | Audit a Claude Code setup or review a project for security, performance and usability issues. Mimir ranks findings by severity and recommends fixes. |
 | **Swift · SwiftUI · USB HID** | **Python · Git · Claude Code** |
-| [Check keyboard compatibility](https://github.com/mithryl/keyloom-macos#keyboard-compatibility) | [Run a first audit](https://github.com/mithryl/mimir#quick-start) |
-
-## Business applications
-
-| [Proposal Kit](https://github.com/mithryl/proposal-kit) | [Meridian](https://github.com/mithryl/meridian-prep) |
-| :--- | :--- |
-| <a href="assets/proposal-kit.png"><img src="assets/proposal-kit.png" width="500" alt="Fictional proposal for a field service dispatch board"></a> | <a href="assets/meridian-prep.png"><img src="assets/meridian-prep.png" width="500" alt="Sample interview brief for a fictional bicycle repair business"></a> |
-| Walk through a consulting proposal and see how each answer shapes the kickoff questionnaire. The demo uses fictional data and keeps form entries in the browser. | Explore an interview brief, copy key points or export it as Markdown. Start with the built-in sample or connect your own API key for live research. |
-| **Next.js · React · TypeScript** | **Next.js · TypeScript · Anthropic API** |
-| [Try the onboarding flow](https://github.com/mithryl/proposal-kit#walk-through-the-demo) | [Explore the sample](https://github.com/mithryl/meridian-prep#sample-mode) |
+| [Check keyboard compatibility](https://github.com/mithryl/keyloom-macos#keyboard-compatibility) | [Run your first audit](https://github.com/mithryl/mimir#quick-start) |
 
 ## Browser apps
 
 | [Drift](https://github.com/mithryl/drift-audio) | [21 · Blackjack Practice](https://github.com/mithryl/blackjack-practice) |
 | :--- | :--- |
 | <a href="assets/drift-audio.png"><img src="assets/drift-audio.png" width="500" alt="Drift playing a timed stereo session"></a> | <a href="assets/blackjack-practice.png"><img src="assets/blackjack-practice.png" width="500" alt="Blackjack practice hand with a pair of aces"></a> |
-| Mix stereo tones with pink noise, save presets and set a session timer. The browser generates the audio locally. | Practice a hand, review the strategy chart or track a running count through a shuffled shoe. Missed decisions come with an explanation. |
+| Create binaural beats with a pair of stereo tones. Adjust the pitch and beat rate, blend in pink noise and save the mix as a preset. | Practice splitting pairs or playing soft hands, then check the strategy chart. In counting mode, set the dealing speed and test your running count. |
 | **Web Audio · React · TypeScript** | **Next.js · React · TypeScript** |
-| [See how the audio works](https://github.com/mithryl/drift-audio#how-it-works) | [Compare practice modes](https://github.com/mithryl/blackjack-practice#practice-modes) |
+| [Explore the audio engine](https://github.com/mithryl/drift-audio#how-it-works) | [Compare practice modes](https://github.com/mithryl/blackjack-practice#practice-modes) |
 
-## Engineering approach
+---
 
-Keep changes easy to inspect and reverse. Keyloom reads back each key assignment after writing it. Mimir starts with a read-only report. Proposal Kit and Meridian use fictional examples so you can try the workflow without sharing private data.
-
-**Have a project in mind?** [Get in touch with Mithryl Labs](https://www.mithryl.dev/). For bugs and feature requests, open an issue in the relevant repository.
+[Discuss a project with Mithryl Labs](https://www.mithryl.dev/)
